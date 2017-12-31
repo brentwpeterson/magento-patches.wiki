@@ -1,0 +1,1 @@
+This site is sponsored by [Wagento Commerce](https://www.wagento.com). For specific information or help please click on the issues button. 
