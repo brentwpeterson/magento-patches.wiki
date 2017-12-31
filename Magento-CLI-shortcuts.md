@@ -1,6 +1,6 @@
 # Helpful shortcuts for bin/magento
 
-A note from @PeterJaap 
+A note from [@PeterJaap](https://github.com/peterjaap) 
 When using a shortcut, Symfony will look for the closest unambiguous match based on the given chars. If a custom command is added, it might run that command or nothing at all.
 
 See this reference: [https://symfony.com/doc/current/components/console/usage.html#shortcut-syntax](https://symfony.com/doc/current/components/console/usage.html#shortcut-syntax)
